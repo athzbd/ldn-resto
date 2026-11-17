@@ -20145,6 +20145,28 @@
         "lat": 51.5128214,
         "lng": -0.0847454
       }
+    },
+    {
+      "id": "the-horses-clerkenwell",
+      "name": "The Horses | Clerkenwell",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Kentish Town",
+      "notes": "",
+      "tags": [],
+      "added": "2026-11-17",
+      "updated": "2026-11-17",
+      "source": {
+        "cid": "17095207121414359963",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.5554692,
+        "lng": -0.138356
+      }
     }
   ],
   "elsewhere": [
