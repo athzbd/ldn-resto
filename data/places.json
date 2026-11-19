@@ -20167,6 +20167,28 @@
         "lat": 51.5554692,
         "lng": -0.138356
       }
+    },
+    {
+      "id": "fred-bakery-oxford-circus",
+      "name": "Fred Bakery Oxford Circus",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Fitzrovia",
+      "notes": "",
+      "tags": [],
+      "added": "2026-11-19",
+      "updated": "2026-11-19",
+      "source": {
+        "cid": "1324758498356701858",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.516482599999996,
+        "lng": -0.1414829
+      }
     }
   ],
   "elsewhere": [
