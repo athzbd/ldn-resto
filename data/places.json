@@ -20189,6 +20189,28 @@
         "lat": 51.516482599999996,
         "lng": -0.1414829
       }
+    },
+    {
+      "id": "sit-with-us",
+      "name": "Sit With Us",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Notting Hill",
+      "notes": "",
+      "tags": [],
+      "added": "2026-11-28",
+      "updated": "2026-11-28",
+      "source": {
+        "cid": "6812575514630795256",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.5153174,
+        "lng": -0.1949754
+      }
     }
   ],
   "elsewhere": [
