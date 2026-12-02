@@ -20211,6 +20211,28 @@
         "lat": 51.5153174,
         "lng": -0.1949754
       }
+    },
+    {
+      "id": "eight-hours",
+      "name": "Eight Hours",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Wandsworth",
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-01",
+      "updated": "2026-12-02",
+      "source": {
+        "cid": "13682729988441328867",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.4615614,
+        "lng": -0.190668
+      }
     }
   ],
   "elsewhere": [
