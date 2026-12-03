@@ -31413,6 +31413,28 @@
         "lat": 3.1630051999999997,
         "lng": 101.6564787
       }
+    },
+    {
+      "id": "fat-belly",
+      "name": "Fat Belly",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-02",
+      "updated": "2026-12-03",
+      "source": {
+        "cid": "8535012965739780003",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 48.8636164,
+        "lng": 2.3629911999999997
+      }
     }
   ],
   "removed": []
