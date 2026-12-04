@@ -20233,6 +20233,28 @@
         "lat": 51.4615614,
         "lng": -0.190668
       }
+    },
+    {
+      "id": "cerveceria-los-primos",
+      "name": "Cervecería Los Primos",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Borough Market",
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-03",
+      "updated": "2026-12-04",
+      "source": {
+        "cid": "11385481958208390397",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.505597099999996,
+        "lng": -0.0920896
+      }
     }
   ],
   "elsewhere": [
