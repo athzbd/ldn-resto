@@ -20255,6 +20255,28 @@
         "lat": 51.505597099999996,
         "lng": -0.0920896
       }
+    },
+    {
+      "id": "dover-street-counter",
+      "name": "Dover Street Counter",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Pimlico",
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-04",
+      "updated": "2026-12-05",
+      "source": {
+        "cid": "10774081194776304760",
+        "order": 1
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.4888924,
+        "lng": -0.1420552
+      }
     }
   ],
   "elsewhere": [
@@ -31456,6 +31478,28 @@
         "placeId": null,
         "lat": 48.8636164,
         "lng": 2.3629911999999997
+      }
+    },
+    {
+      "id": "gepuklah-by-mingchuun",
+      "name": "Gepuklah by mingchuun",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-04",
+      "updated": "2026-12-05",
+      "source": {
+        "cid": "5767985030548080878",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1310252,
+        "lng": 101.6211884
       }
     }
   ],
