@@ -20277,6 +20277,28 @@
         "lat": 51.4888924,
         "lng": -0.1420552
       }
+    },
+    {
+      "id": "tilly-s",
+      "name": "Tilly's",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": "Shepherd's Bush",
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "source": {
+        "cid": "86127143804396935",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 51.505859099999995,
+        "lng": -0.22579049999999998
+      }
     }
   ],
   "elsewhere": [
