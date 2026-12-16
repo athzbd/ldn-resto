@@ -2325,28 +2325,6 @@
       }
     },
     {
-      "id": "greyhound-cafe",
-      "name": "Greyhound Cafe",
-      "lists": [
-        "favourites"
-      ],
-      "categories": [],
-      "area": "Fitzrovia",
-      "notes": "",
-      "tags": [],
-      "added": "2022-07-31",
-      "updated": "2026-11-10",
-      "source": {
-        "cid": "13297893224405690248",
-        "order": 127
-      },
-      "google": {
-        "placeId": null,
-        "lat": 51.5184339,
-        "lng": -0.13774419999999998
-      }
-    },
-    {
       "id": "blank-street-coffee",
       "name": "Blank Street Coffee",
       "lists": [
