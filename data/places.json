@@ -31501,6 +31501,28 @@
         "lat": 3.1310252,
         "lng": 101.6211884
       }
+    },
+    {
+      "id": "contramar",
+      "name": "Contramar",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "source": {
+        "cid": "1047725080642144831",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 19.4223288,
+        "lng": -99.15515479999999
+      }
     }
   ],
   "removed": []
