@@ -31523,6 +31523,28 @@
         "lat": 19.4223288,
         "lng": -99.15515479999999
       }
+    },
+    {
+      "id": "tendon-kohaku-ttdi",
+      "name": "Tendon Kohaku TTDI",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-19",
+      "updated": "2026-12-19",
+      "source": {
+        "cid": "9028789607309882401",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1456861,
+        "lng": 101.64339199999999
+      }
     }
   ],
   "removed": []
