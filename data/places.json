@@ -31545,6 +31545,28 @@
         "lat": 3.1456861,
         "lng": 101.64339199999999
       }
+    },
+    {
+      "id": "pan-heong-restaurant-batu-caves",
+      "name": "Pan Heong Restaurant • Batu Caves",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "source": {
+        "cid": "6876145377084158844",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.233522,
+        "lng": 101.673734
+      }
     }
   ],
   "removed": []
