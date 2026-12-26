@@ -31567,6 +31567,28 @@
         "lat": 3.233522,
         "lng": 101.673734
       }
+    },
+    {
+      "id": "kung-jung-korean-restaurant-pnb-perdana-binjai",
+      "name": "Kung Jung Korean Restaurant | PNB Perdana Binjai",
+      "lists": [
+        "favourites"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "source": {
+        "cid": "8737868427316408296",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1579382,
+        "lng": 101.71854169999999
+      }
     }
   ],
   "removed": []
