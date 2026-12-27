@@ -31589,6 +31589,28 @@
         "lat": 3.1579382,
         "lng": 101.71854169999999
       }
+    },
+    {
+      "id": "two-sons-bistro-publika",
+      "name": "Two Sons Bistro @ Publika",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "source": {
+        "cid": "16379994836747621009",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1706763,
+        "lng": 101.6670261
+      }
     }
   ],
   "removed": []
