@@ -31611,6 +31611,28 @@
         "lat": 3.1706763,
         "lng": 101.6670261
       }
+    },
+    {
+      "id": "ipoh-onn-kee-taugeh-ayam-sri-hartamas-kl",
+      "name": "Ipoh Onn Kee Taugeh Ayam 怡保安记芽菜鸡 (Sri Hartamas, KL)",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-28",
+      "updated": "2026-12-28",
+      "source": {
+        "cid": "4247781466870514283",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1637481,
+        "lng": 101.6490764
+      }
     }
   ],
   "removed": []
