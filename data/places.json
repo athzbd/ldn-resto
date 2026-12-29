@@ -31633,6 +31633,50 @@
         "lat": 3.1637481,
         "lng": 101.6490764
       }
+    },
+    {
+      "id": "unstable-concoction-cafe",
+      "name": "Unstable Concoction Cafe",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "source": {
+        "cid": "16387954855102490576",
+        "order": 0
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1626325,
+        "lng": 101.649615
+      }
+    },
+    {
+      "id": "nono-sips",
+      "name": "Nono Sips",
+      "lists": [
+        "want-to-go"
+      ],
+      "categories": [],
+      "area": null,
+      "notes": "",
+      "tags": [],
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "source": {
+        "cid": "16073945422125778837",
+        "order": 1
+      },
+      "google": {
+        "placeId": null,
+        "lat": 3.1725233,
+        "lng": 101.6483986
+      }
     }
   ],
   "removed": []
